@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/andresiglesias1201-glitch/Album-Panini/static/css/main.e6c13ad2.css",
+    "main.js": "/andresiglesias1201-glitch/Album-Panini/static/js/main.9d0e309b.js",
+    "static/js/453.198f5ed4.chunk.js": "/andresiglesias1201-glitch/Album-Panini/static/js/453.198f5ed4.chunk.js",
+    "index.html": "/andresiglesias1201-glitch/Album-Panini/index.html",
+    "main.e6c13ad2.css.map": "/andresiglesias1201-glitch/Album-Panini/static/css/main.e6c13ad2.css.map",
+    "main.9d0e309b.js.map": "/andresiglesias1201-glitch/Album-Panini/static/js/main.9d0e309b.js.map",
+    "453.198f5ed4.chunk.js.map": "/andresiglesias1201-glitch/Album-Panini/static/js/453.198f5ed4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9d0e309b.js"
+  ]
+}
